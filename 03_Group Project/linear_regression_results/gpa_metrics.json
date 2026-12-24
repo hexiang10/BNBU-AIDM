@@ -1,0 +1,35 @@
+{
+  "model": "multiple_linear_regression_batch_gradient_descent",
+  "reference_activity": "Physical_Activity_Hours_Per_Day",
+  "features": [
+    "Study_Hours_Per_Day",
+    "Extracurricular_Hours_Per_Day",
+    "Sleep_Hours_Per_Day",
+    "Social_Hours_Per_Day"
+  ],
+  "random_state": 42,
+  "train_n": 1500,
+  "test_n": 500,
+  "learning_rate": 0.1,
+  "updates": 128,
+  "initial_train_mse": 9.802754666666667,
+  "final_train_mse": 0.04032549934920072,
+  "final_gradient_norm": 9.909842249839656e-11,
+  "max_parameter_difference_vs_ols": 4.814158479412439e-11,
+  "test_mae": 0.1649269154411498,
+  "baseline_test_mae": 0.2445403733333333,
+  "standardized_parameters": [
+    3.1168266666654385,
+    0.21863758763455673,
+    -0.014868546769360835,
+    -0.004023259560041508,
+    0.0009732295549399608
+  ],
+  "raw_intercept": 2.0077725393079335,
+  "raw_coefficients": {
+    "Study_Hours_Per_Day": 0.15420014905989507,
+    "Extracurricular_Hours_Per_Day": -0.012920928329827216,
+    "Sleep_Hours_Per_Day": -0.00276673493910317,
+    "Social_Hours_Per_Day": 0.0005732801671968744
+  }
+}
