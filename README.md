@@ -1,2 +1,5 @@
-# AI & Digital Media Concentration
-AIDM focuses on the application of big data analysis and artificial intelligence in the field of media, aiming to share and provide cutting-edge interdisciplinary knowledge and skills required in the computing and digital age. The project covers basic areas such as big data analysis, artificial intelligence theory and application, and media communication, offering rich theoretical and practical knowledge about media and its operation in the context of digital transformation.
+# COMM 7370 人工智能理论与应用
+
+This course aims to introduce students to the fundamental concepts, models, and techniques in artificial intelligence. It provides an overview of the history, applications, and future prospects of AI, followed by core topics including search strategies, regression methods, clustering algorithms, and neural networks.
+
+By the end of the course, students will be able to understand major AI paradigms, explain their underlying logic, and apply core techniques to solve real world AI problems.
